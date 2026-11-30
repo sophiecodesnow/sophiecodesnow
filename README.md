@@ -83,6 +83,12 @@ Investigating simulated brute-force attacks and malware distribution, analysing 
 
 [View Project](projects/Brute-Force-and-Malware-Analysis/Security-Incident-Report-Brute-Force-and-Malware-Distribution.pdf)
 
+### Incident Handler's Journal
+
+A collection of practical incident response exercises documenting security scenarios, investigation methods, tools and findings. The journal records the steps taken during each exercise, including the use of network analysis tools and intrusion detection systems.
+
+[View Incident Handler's Journal](projects/Incident-Handlers-Journal/Incident-Handlers-Journal.pdf)
+
 ### TCP SYN Flood Analysis
 
 Exploring TCP SYN flood attacks, understanding how denial-of-service attacks affect network availability and examining network security measures.
