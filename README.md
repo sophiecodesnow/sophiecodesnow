@@ -43,6 +43,10 @@ As I continued learning about technology, I discovered cybersecurity and became 
 <a href="https://coursera.org/share/3a47e1a3101685b15688df3b5e15a087" target="_blank">
     <img src="https://img.shields.io/badge/Google_Assets_Threats_and_Vulnerabilities-4285F4?style=for-the-badge&logo=Google&logoColor=white" alt="Google Assets Threats and Vulnerabilities " />
   </a>
+
+  <a href="https://coursera.org/share/9b2154cf338216831a4c1d6d4c5c9a69" target="_blank">
+    <img src="https://img.shields.io/badge/Google_Sound_the_Alarm:_Detection_and_Response-4285F4?style=for-the-badge&logo=Google&logoColor=white" alt="Google Sound the Alarm: Detection and Response" />
+</a>
   
   <a href="https://www.credly.com/badges/6281df34-e6de-4855-b423-36ac8253f344/" target="_blank">
     <img src="https://img.shields.io/badge/Cisco-Introduction_to_Cybersecurity-1BA0D7?style=for-the-badge&logo=Cisco&logoColor=white" alt="Cisco Introduction to Cybersecurity" />
